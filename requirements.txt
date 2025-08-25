@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+requests
+langchain
+langchain-community
+openai
+pydantic
+sqlalchemy
+psycopg2-binary
+python-dotenv

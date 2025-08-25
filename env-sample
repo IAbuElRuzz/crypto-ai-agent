@@ -1,0 +1,2 @@
+OPENAI_API_KEY=
+DATABASE_URL=postgresql://postgres:postgres@db:5433/crypto
